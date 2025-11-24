@@ -1,0 +1,5 @@
+{
+  "name": "AlgebraGen Pro",
+  "description": "A sophisticated random algebra question generator based on Bloom's Taxonomy, featuring seeded randomization and step-by-step solutions.",
+  "requestFramePermissions": []
+}
